@@ -1,0 +1,151 @@
+.member-complaint-page {
+  padding: 22px;
+}
+
+.member-complaint-page__header {
+  margin-bottom: 20px;
+}
+
+.member-complaint-page__header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  font-weight: 800;
+  color: #2f2f2f;
+}
+
+.member-complaint-page__header p {
+  margin: 0;
+  font-size: 15px;
+  color: #666;
+}
+
+.complaint-card {
+  background: #ffffff;
+  border: 1px solid #f1dede;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.complaint-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #f4e3e6;
+}
+
+.complaint-create-btn {
+  border: none;
+  background: #f06f86;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.complaint-create-btn:hover {
+  opacity: 0.92;
+}
+
+.complaint-filter-btn {
+  border: 1px solid #f1dede;
+  background: #fff;
+  color: #555;
+  padding: 10px 18px;
+  border-radius: 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.complaint-filter-btn:hover {
+  background: #fff7f8;
+}
+
+.complaint-table-header {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1.2fr 1fr;
+  padding: 18px 24px;
+  background: #fffafb;
+  border-bottom: 1px solid #f4e3e6;
+  font-size: 16px;
+  font-weight: 700;
+  color: #4a4a4a;
+}
+
+.complaint-empty {
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8f8f8f;
+  font-size: 17px;
+  background: #fff;
+}
+
+.complaint-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  border-top: 1px solid #f4e3e6;
+  color: #777;
+  font-size: 15px;
+}
+
+.complaint-pagination {
+  display: flex;
+  gap: 10px;
+}
+
+.complaint-pagination button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #f1dede;
+  background: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 15px;
+  color: #666;
+}
+
+.complaint-pagination button.active {
+  background: #f06f86;
+  color: #fff;
+  border-color: #f06f86;
+}
+
+.complaint-pagination button:hover {
+  background: #fff4f6;
+}
+
+@media (max-width: 992px) {
+  .complaint-table-header {
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    font-size: 14px;
+  }
+
+  .complaint-card__footer {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .member-complaint-page {
+    padding: 16px;
+  }
+
+  .complaint-card__top {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .complaint-table-header {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 10px;
+  }
+}

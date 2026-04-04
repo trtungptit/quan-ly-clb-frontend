@@ -1,0 +1,14 @@
+.topbar__icon-btn {
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 4px;
+  color: #333;
+}
+
+.topbar__icon-btn:hover {
+  opacity: 0.7;
+}

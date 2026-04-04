@@ -1,0 +1,55 @@
+.member-activity-page {
+  padding: 22px;
+}
+
+.member-activity-page__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.member-activity-page__header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #2f2f2f;
+  margin: 0 0 8px;
+}
+
+.member-activity-page__header p {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+}
+
+.activity-table-card {
+  background: #ffffff;
+  border: 1px solid #f0dede;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.activity-table-header {
+  display: grid;
+  grid-template-columns: 2.1fr 1.2fr 1.4fr 1.4fr 1fr;
+  gap: 0;
+  padding: 18px 24px;
+  border-bottom: 1px solid #f3dfe3;
+  background: #fffafb;
+  font-size: 16px;
+  font-weight: 700;
+  color: #444;
+}
+
+.activity-table-header > div {
+  display: flex;
+  align-items: center;
+}
+
+.activity-table-empty {
+  padding: 36px 24px;
+  text-align: center;
+  font-size: 15px;
+  color: #888;
+  background: #fff;
+}
