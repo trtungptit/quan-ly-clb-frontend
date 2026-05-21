@@ -1,0 +1,135 @@
+.checkin-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff0f5 0%, #ffe4ef 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", "Outfit", sans-serif;
+  padding: 24px;
+}
+
+.checkin-card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 48px 40px;
+  max-width: 440px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 8px 40px rgba(234, 91, 107, 0.14);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.checkin-icon {
+  font-size: 56px;
+  line-height: 1;
+}
+
+.checkin-icon--success {
+  color: #2e7d32;
+  background: #e8f5e9;
+  border-radius: 50%;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
+.checkin-icon--error {
+  color: #c62828;
+  background: #ffebee;
+  border-radius: 50%;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
+.checkin-icon--warn {
+  color: #e65100;
+  background: #fff3e0;
+  border-radius: 50%;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
+.checkin-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #2f2f2f;
+  margin: 0;
+}
+
+.checkin-desc {
+  font-size: 15px;
+  color: #555;
+  margin: 0;
+  line-height: 1.55;
+}
+
+.checkin-user {
+  font-size: 14px;
+  color: #888;
+  background: #fff7f8;
+  padding: 10px 18px;
+  border-radius: 12px;
+  width: 100%;
+}
+
+.checkin-warning {
+  color: #d81b60;
+  font-weight: 600;
+}
+
+.checkin-error {
+  color: #c62828;
+}
+
+.checkin-loading {
+  font-size: 16px;
+  color: #888;
+  padding: 24px;
+}
+
+.checkin-btn {
+  margin-top: 8px;
+  padding: 13px 30px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  background: #f5f5f5;
+  color: #555;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.checkin-btn:hover {
+  background: #efefef;
+}
+
+.checkin-btn--primary {
+  background: linear-gradient(135deg, #f37d95, #ef5f7d);
+  color: #fff;
+  border: none;
+}
+
+.checkin-btn--primary:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.checkin-btn--primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

@@ -1,0 +1,47 @@
+.member-achievement-page {
+  padding: 22px;
+}
+
+/* HEADER */
+.member-achievement-page__header {
+  margin-bottom: 20px;
+}
+
+.member-achievement-page__header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #2f2f2f;
+  margin-bottom: 6px;
+}
+
+.member-achievement-page__header p {
+  color: #666;
+  font-size: 15px;
+}
+
+/* CARD */
+.achievement-table-card {
+  background: #fff;
+  border: 1px solid #f0dede;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* HEADER TABLE */
+.achievement-table-header {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1.4fr 1fr;
+  padding: 18px 24px;
+  background: #fffafb;
+  border-bottom: 1px solid #f3dfe3;
+  font-weight: 700;
+  color: #444;
+}
+
+/* EMPTY */
+.achievement-empty {
+  padding: 40px;
+  text-align: center;
+  color: #999;
+  font-size: 15px;
+}
